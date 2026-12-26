@@ -1,0 +1,9 @@
+# Runtime backend data (never commit user credentials or sessions)
+data/*.json
+data/*.tmp.*
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
